@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<!-- saved from url=(0041)http://127.0.0.1:5500/frontend/index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI-Powered Code Learning and Debugging Assistant</title>
+    <link rel="stylesheet" href="./AI-Powered Code Learning and Debugging Assistant_files/style.css">
+</head>
+<body>
+    <h1>AI-Powered Code Learning and Debugging Assistant</h1>
+
+    <section>
+        <h2>Code Analysis and Explanation</h2>
+        <textarea id="codeInput" placeholder="Enter your code here..."></textarea>
+        <button id="analyzeBtn">Analyze Code</button>
+        <pre id="analysisResult"></pre>
+    </section>
+
+    <section>
+        <h2>Automated Error Detection and Debugging</h2>
+        <button id="debugBtn">Debug Code</button>
+        <pre id="debugResult"></pre>
+    </section>
+
+    <section>
+        <h2>Programming Exercise Generation</h2>
+        <select id="difficultySelect">
+            <option value="easy">Easy</option>
+            <option value="medium">Medium</option>
+            <option value="hard">Hard</option>
+        </select>
+        <button id="generateExerciseBtn">Generate Exercise</button>
+        <pre id="exerciseResult"></pre>
+    </section>
+
+    <section>
+        <h2>Interactive Tutorials</h2>
+        <button id="prevStepBtn">Previous Step</button>
+        <button id="nextStepBtn">Next Step</button>
+        <pre id="tutorialContent">Error: Unexpected token '&lt;', "&lt;!DOCTYPE "... is not valid JSON</pre>
+    </section>
+
+    <script src="./AI-Powered Code Learning and Debugging Assistant_files/script.js.download"></script>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+
+</body></html>
